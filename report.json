@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T12:39:34+00:00",
+  "generated": "2026-12-01T18:35:16+00:00",
   "sites_checked": 14,
   "sites_failed": [],
   "retrain_recommended": [
@@ -12,37 +12,37 @@
     {
       "forecast_model": "gbm",
       "horizon_h": 1,
-      "n": 2468,
-      "mae": 0.0999,
-      "coverage": 0.7978
+      "n": 2481,
+      "mae": 0.0997,
+      "coverage": 0.7977
     },
     {
       "forecast_model": "gbm",
       "horizon_h": 3,
-      "n": 2471,
-      "mae": 0.1768,
-      "coverage": 0.7997
+      "n": 2484,
+      "mae": 0.1764,
+      "coverage": 0.7995
     },
     {
       "forecast_model": "gbm",
       "horizon_h": 6,
-      "n": 2472,
-      "mae": 0.2543,
-      "coverage": 0.8131
+      "n": 2486,
+      "mae": 0.2541,
+      "coverage": 0.8138
     },
     {
       "forecast_model": "gbm",
       "horizon_h": 12,
-      "n": 2451,
-      "mae": 0.3167,
-      "coverage": 0.836
+      "n": 2467,
+      "mae": 0.3159,
+      "coverage": 0.8362
     },
     {
       "forecast_model": "gbm",
       "horizon_h": 24,
-      "n": 2427,
-      "mae": 0.3643,
-      "coverage": 0.8574
+      "n": 2440,
+      "mae": 0.3635,
+      "coverage": 0.8582
     },
     {
       "forecast_model": "gbm_weather",
@@ -80,7 +80,7 @@
       "coverage": 0.6964
     }
   ],
-  "forward_holdout_rows": 12849,
+  "forward_holdout_rows": 12918,
   "sites": {
     "USGS-03293500": {
       "site_id": "USGS-03293500",
@@ -88,12 +88,12 @@
       "forecast_model": "gbm",
       "weather_status": "disabled",
       "action": "none",
-      "as_of": "2026-12-01T12:15:00+00:00",
+      "as_of": "2026-12-01T18:15:00+00:00",
       "retrain": {
         "site_id": "USGS-03293500",
         "model_age_days": 50.0,
         "missing_do_7d": 0.0,
-        "logged_forecasts": 940,
+        "logged_forecasts": 945,
         "retrain": false,
         "reasons": [],
         "scored_forecasts": 799
@@ -115,11 +115,11 @@
         "n_current": 280,
         "n_reference": 280,
         "median_24h": {
-          "psi": 4.38,
+          "psi": 3.8967,
           "status": "major"
         },
         "p_low_do": {
-          "psi": 4.4444,
+          "psi": 3.8948,
           "status": "major"
         },
         "status": "major"
@@ -141,18 +141,18 @@
       "forecast_model": "gbm",
       "weather_status": "disabled",
       "action": "none",
-      "as_of": "2026-12-01T12:00:00+00:00",
+      "as_of": "2026-12-01T18:00:00+00:00",
       "retrain": {
         "site_id": "USGS-02344630",
         "model_age_days": 50.0,
-        "missing_do_7d": 0.005952380952380931,
-        "logged_forecasts": 940,
+        "missing_do_7d": 0.0,
+        "logged_forecasts": 945,
         "retrain": true,
         "reasons": [
-          "MAE at 1 h is 5.33x its evaluation level",
-          "MAE at 3 h is 2.53x its evaluation level",
-          "MAE at 6 h is 1.63x its evaluation level",
-          "MAE at 12 h is 1.31x its evaluation level",
+          "MAE at 1 h is 5.27x its evaluation level",
+          "MAE at 3 h is 2.50x its evaluation level",
+          "MAE at 6 h is 1.62x its evaluation level",
+          "MAE at 12 h is 1.30x its evaluation level",
           "interval coverage 0.45 below 0.65"
         ],
         "scored_forecasts": 796
@@ -174,7 +174,7 @@
         "n_current": 280,
         "n_reference": 280,
         "median_24h": {
-          "psi": 4.0837,
+          "psi": 4.0308,
           "status": "major"
         },
         "p_low_do": {
@@ -184,7 +184,7 @@
         "status": "major"
       },
       "input_health": {
-        "do_observed_7d": 0.9940476190476191
+        "do_observed_7d": 1.0
       },
       "reference_mae": {
         "1": 0.0765520897987557,
@@ -200,20 +200,20 @@
       "forecast_model": "gbm",
       "weather_status": "disabled",
       "action": "none",
-      "as_of": "2026-12-01T11:45:00+00:00",
+      "as_of": "2026-12-01T17:45:00+00:00",
       "retrain": {
         "site_id": "USGS-08065350",
         "model_age_days": 50.0,
         "missing_do_7d": 0.0,
-        "logged_forecasts": 940,
+        "logged_forecasts": 945,
         "retrain": true,
         "reasons": [
-          "MAE at 1 h is 4.58x its evaluation level",
-          "MAE at 3 h is 3.20x its evaluation level",
-          "MAE at 6 h is 2.30x its evaluation level",
+          "MAE at 1 h is 4.55x its evaluation level",
+          "MAE at 3 h is 3.18x its evaluation level",
+          "MAE at 6 h is 2.27x its evaluation level",
           "MAE at 12 h is 1.73x its evaluation level",
-          "MAE at 24 h is 1.60x its evaluation level",
-          "interval coverage 0.50 below 0.65"
+          "MAE at 24 h is 1.59x its evaluation level",
+          "interval coverage 0.51 below 0.65"
         ],
         "scored_forecasts": 799
       },
@@ -234,11 +234,11 @@
         "n_current": 280,
         "n_reference": 280,
         "median_24h": {
-          "psi": 2.6537,
+          "psi": 2.1383,
           "status": "major"
         },
         "p_low_do": {
-          "psi": 4.5733,
+          "psi": 4.4973,
           "status": "major"
         },
         "status": "major"
@@ -260,12 +260,12 @@
       "forecast_model": "gbm",
       "weather_status": "disabled",
       "action": "none",
-      "as_of": "2026-12-01T11:30:00+00:00",
+      "as_of": "2026-12-01T17:30:00+00:00",
       "retrain": {
         "site_id": "USGS-02336313",
         "model_age_days": 50.0,
         "missing_do_7d": 0.0014880952380952328,
-        "logged_forecasts": 940,
+        "logged_forecasts": 945,
         "retrain": false,
         "reasons": [],
         "scored_forecasts": 799
@@ -287,11 +287,11 @@
         "n_current": 280,
         "n_reference": 280,
         "median_24h": {
-          "psi": 1.523,
+          "psi": 1.4901,
           "status": "major"
         },
         "p_low_do": {
-          "psi": 1.9345,
+          "psi": 2.4487,
           "status": "major"
         },
         "status": "major"
@@ -313,12 +313,12 @@
       "forecast_model": "gbm",
       "weather_status": "disabled",
       "action": "none",
-      "as_of": "2026-12-01T12:15:00+00:00",
+      "as_of": "2026-12-01T18:15:00+00:00",
       "retrain": {
         "site_id": "USGS-02110400",
         "model_age_days": 50.0,
         "missing_do_7d": 0.0,
-        "logged_forecasts": 940,
+        "logged_forecasts": 945,
         "retrain": false,
         "reasons": [],
         "scored_forecasts": 798
@@ -340,11 +340,11 @@
         "n_current": 280,
         "n_reference": 280,
         "median_24h": {
-          "psi": 0.3856,
+          "psi": 0.4201,
           "status": "major"
         },
         "p_low_do": {
-          "psi": 2.525,
+          "psi": 2.3235,
           "status": "major"
         },
         "status": "major"
@@ -365,25 +365,25 @@
       "issued": 5,
       "forecast_model": "gbm",
       "weather_status": "disabled",
-      "action": "maintenance",
-      "as_of": "2026-12-01T11:30:00+00:00",
+      "action": "none",
+      "as_of": "2026-12-01T17:30:00+00:00",
       "retrain": {
         "site_id": "USGS-10133650",
         "model_age_days": 50.0,
         "missing_do_7d": 0.0,
-        "logged_forecasts": 940,
+        "logged_forecasts": 945,
         "retrain": false,
         "reasons": [],
         "scored_forecasts": 800
       },
       "input_drift": {
-        "worst": "stable",
+        "worst": "moderate",
         "n_major": 0,
         "alert": false,
         "features": {
           "do": "stable",
           "temp": "stable",
-          "spcond": "stable",
+          "spcond": "moderate",
           "turb": "unknown",
           "q": "stable"
         }
@@ -393,7 +393,7 @@
         "n_current": 280,
         "n_reference": 280,
         "median_24h": {
-          "psi": 4.4987,
+          "psi": 4.6597,
           "status": "major"
         },
         "p_low_do": {
@@ -419,12 +419,12 @@
       "forecast_model": "gbm",
       "weather_status": "disabled",
       "action": "none",
-      "as_of": "2026-12-01T11:45:00+00:00",
+      "as_of": "2026-12-01T17:45:00+00:00",
       "retrain": {
         "site_id": "USGS-01654500",
         "model_age_days": 50.0,
-        "missing_do_7d": 0.0014880952380952328,
-        "logged_forecasts": 940,
+        "missing_do_7d": 0.0,
+        "logged_forecasts": 945,
         "retrain": false,
         "reasons": [],
         "scored_forecasts": 618
@@ -446,7 +446,7 @@
         "n_current": 280,
         "n_reference": 280,
         "median_24h": {
-          "psi": 4.622,
+          "psi": 5.1384,
           "status": "major"
         },
         "p_low_do": {
@@ -456,7 +456,7 @@
         "status": "major"
       },
       "input_health": {
-        "do_observed_7d": 0.9985119047619048
+        "do_observed_7d": 1.0
       },
       "reference_mae": {
         "1": 0.12004101373015232,
@@ -468,21 +468,21 @@
     },
     "USGS-05576195": {
       "site_id": "USGS-05576195",
-      "issued": 0,
-      "forecast_model": null,
+      "issued": 5,
+      "forecast_model": "gbm",
       "weather_status": "disabled",
-      "action": "maintenance",
-      "as_of": "2026-12-01T12:00:00+00:00",
+      "action": "warning",
+      "as_of": "2026-12-01T17:30:00+00:00",
       "retrain": {
         "site_id": "USGS-05576195",
         "model_age_days": 50.0,
-        "missing_do_7d": 0.9568452380952381,
-        "logged_forecasts": 865,
+        "missing_do_7d": 0.9821428571428571,
+        "logged_forecasts": 870,
         "retrain": true,
         "reasons": [
-          "96% of DO missing over the last 7 days"
+          "98% of DO missing over the last 7 days"
         ],
-        "scored_forecasts": 665
+        "scored_forecasts": 658
       },
       "input_drift": {
         "worst": "elevated",
@@ -498,20 +498,20 @@
       },
       "output_drift": {
         "window_days": 14,
-        "n_current": 280,
+        "n_current": 205,
         "n_reference": 280,
         "median_24h": {
-          "psi": 3.0887,
-          "status": "major"
+          "psi": null,
+          "status": "unknown"
         },
         "p_low_do": {
-          "psi": 3.3353,
-          "status": "major"
+          "psi": null,
+          "status": "unknown"
         },
-        "status": "major"
+        "status": "unknown"
       },
       "input_health": {
-        "do_observed_7d": 0.043154761904761904
+        "do_observed_7d": 0.017857142857142856
       },
       "reference_mae": {
         "1": 0.24569831101407316,
@@ -527,12 +527,12 @@
       "forecast_model": "gbm",
       "weather_status": "disabled",
       "action": "none",
-      "as_of": "2026-12-01T12:15:00+00:00",
+      "as_of": "2026-12-01T18:15:00+00:00",
       "retrain": {
         "site_id": "USGS-02110704",
         "model_age_days": 50.0,
         "missing_do_7d": 0.0,
-        "logged_forecasts": 940,
+        "logged_forecasts": 945,
         "retrain": false,
         "reasons": [],
         "scored_forecasts": 800
@@ -558,7 +558,7 @@
           "status": "major"
         },
         "p_low_do": {
-          "psi": 8.2392,
+          "psi": 8.2076,
           "status": "major"
         },
         "status": "major"
@@ -580,15 +580,15 @@
       "forecast_model": "gbm",
       "weather_status": "disabled",
       "action": "none",
-      "as_of": "2026-12-01T12:15:00+00:00",
+      "as_of": "2026-12-01T18:15:00+00:00",
       "retrain": {
         "site_id": "USGS-08068000",
         "model_age_days": 50.0,
         "missing_do_7d": 0.0,
-        "logged_forecasts": 940,
+        "logged_forecasts": 945,
         "retrain": false,
         "reasons": [],
-        "scored_forecasts": 797
+        "scored_forecasts": 798
       },
       "input_drift": {
         "worst": "major",
@@ -607,11 +607,11 @@
         "n_current": 280,
         "n_reference": 280,
         "median_24h": {
-          "psi": 1.8019,
+          "psi": 1.7963,
           "status": "major"
         },
         "p_low_do": {
-          "psi": 3.4014,
+          "psi": 3.519,
           "status": "major"
         },
         "status": "major"
@@ -633,12 +633,12 @@
       "forecast_model": "gbm",
       "weather_status": "disabled",
       "action": "none",
-      "as_of": "2026-12-01T12:15:00+00:00",
+      "as_of": "2026-12-01T18:15:00+00:00",
       "retrain": {
         "site_id": "USGS-07143672",
         "model_age_days": 50.0,
         "missing_do_7d": 0.0,
-        "logged_forecasts": 940,
+        "logged_forecasts": 945,
         "retrain": false,
         "reasons": [],
         "scored_forecasts": 799
@@ -660,11 +660,11 @@
         "n_current": 280,
         "n_reference": 280,
         "median_24h": {
-          "psi": 2.395,
+          "psi": 2.1317,
           "status": "major"
         },
         "p_low_do": {
-          "psi": 2.521,
+          "psi": 3.0214,
           "status": "major"
         },
         "status": "major"
@@ -686,12 +686,12 @@
       "forecast_model": "gbm",
       "weather_status": "disabled",
       "action": "none",
-      "as_of": "2026-12-01T11:45:00+00:00",
+      "as_of": "2026-12-01T17:45:00+00:00",
       "retrain": {
         "site_id": "USGS-03290500",
         "model_age_days": 50.0,
         "missing_do_7d": 0.0,
-        "logged_forecasts": 940,
+        "logged_forecasts": 945,
         "retrain": false,
         "reasons": [],
         "scored_forecasts": 800
@@ -739,12 +739,12 @@
       "forecast_model": "gbm",
       "weather_status": "disabled",
       "action": "none",
-      "as_of": "2026-12-01T12:00:00+00:00",
+      "as_of": "2026-12-01T18:00:00+00:00",
       "retrain": {
         "site_id": "USGS-01184000",
         "model_age_days": 50.0,
         "missing_do_7d": 0.005952380952380931,
-        "logged_forecasts": 940,
+        "logged_forecasts": 945,
         "retrain": false,
         "reasons": [],
         "scored_forecasts": 800
@@ -792,12 +792,12 @@
       "forecast_model": "gbm",
       "weather_status": "disabled",
       "action": "none",
-      "as_of": "2026-12-01T12:00:00+00:00",
+      "as_of": "2026-12-01T18:00:00+00:00",
       "retrain": {
         "site_id": "USGS-08211200",
         "model_age_days": 50.0,
         "missing_do_7d": 0.0,
-        "logged_forecasts": 940,
+        "logged_forecasts": 945,
         "retrain": false,
         "reasons": [],
         "scored_forecasts": 800
@@ -819,7 +819,7 @@
         "n_current": 280,
         "n_reference": 280,
         "median_24h": {
-          "psi": 4.6104,
+          "psi": 5.2081,
           "status": "major"
         },
         "p_low_do": {
