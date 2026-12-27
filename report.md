@@ -1,19 +1,19 @@
-# Monitoring report, 2026-12-26T22:00:32+00:00
+# Monitoring report, 2026-12-27T05:58:18+00:00
 
 * Sites checked: 14 (failed: none)
 * Retrain recommended: USGS-02344630, USGS-07143672
 * Input drift alerts (two or more inputs far outside their normal year-to-year range): none
-* Matured forecasts scored so far (forward holdout): 17822
+* Matured forecasts scored so far (forward holdout): 17885
 
 ## Forward holdout
 
 | Forecaster | Horizon | n | MAE (mg/L) | 80% coverage |
 |---|---|---|---|---|
-| gbm | 1 h | 3461 | 0.094 | 0.81 |
-| gbm | 3 h | 3464 | 0.169 | 0.81 |
-| gbm | 6 h | 3464 | 0.248 | 0.82 |
-| gbm | 12 h | 3445 | 0.318 | 0.83 |
-| gbm | 24 h | 3428 | 0.383 | 0.84 |
+| gbm | 1 h | 3474 | 0.094 | 0.81 |
+| gbm | 3 h | 3477 | 0.169 | 0.81 |
+| gbm | 6 h | 3477 | 0.248 | 0.82 |
+| gbm | 12 h | 3458 | 0.317 | 0.83 |
+| gbm | 24 h | 3439 | 0.383 | 0.84 |
 | gbm_weather | 1 h | 112 | 0.104 | 0.80 |
 | gbm_weather | 3 h | 112 | 0.196 | 0.84 |
 | gbm_weather | 6 h | 112 | 0.315 | 0.82 |
@@ -24,16 +24,16 @@
 
 | Site | Model | Weather | Action | Input drift | Output drift | Retrain |
 |---|---|---|---|---|---|---|
-| USGS-01184000 | gbm | disabled | none | elevated | unknown | no |
+| USGS-01184000 | gbm | disabled | maintenance | elevated | unknown | no |
 | USGS-01654500 | gbm | disabled | none | elevated | unknown | no |
 | USGS-02110400 | gbm | disabled | none | major (1 major) | unknown | no |
 | USGS-02110704 | gbm | disabled | none | stable | unknown | no |
 | USGS-02336313 | gbm | disabled | none | moderate | unknown | no |
-| USGS-02344630 | gbm | disabled | none | stable | unknown | yes: MAE at 1 h is 2.48x its evaluation level; MAE at 3 h is 1.43x its evaluation level |
+| USGS-02344630 | gbm | disabled | none | stable | unknown | yes: MAE at 1 h is 2.42x its evaluation level; MAE at 3 h is 1.42x its evaluation level |
 | USGS-03290500 | gbm | disabled | none | stable | unknown | no |
 | USGS-03293500 | gbm | disabled | none | major (1 major) | unknown | no |
 | USGS-05576195 | gbm | disabled | warning | major (1 major) | unknown | no |
-| USGS-07143672 | gbm | disabled | none | elevated | unknown | yes: MAE at 1 h is 1.67x its evaluation level; interval coverage 0.55 below 0.65 |
+| USGS-07143672 | gbm | disabled | none | elevated | unknown | yes: MAE at 1 h is 1.68x its evaluation level; interval coverage 0.55 below 0.65 |
 | USGS-08065350 | gbm | disabled | none | major (1 major) | unknown | no |
 | USGS-08068000 | gbm | disabled | none | stable | unknown | no |
 | USGS-08211200 | gbm | disabled | none | major (1 major) | unknown | no |
