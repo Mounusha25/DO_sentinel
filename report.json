@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T06:42:31+00:00",
+  "generated": "2027-01-02T18:32:51+00:00",
   "sites_checked": 14,
   "sites_failed": [],
   "retrain_recommended": [
@@ -11,37 +11,37 @@
     {
       "forecast_model": "gbm",
       "horizon_h": 1,
-      "n": 3649,
-      "mae": 0.0925,
-      "coverage": 0.8136
+      "n": 3663,
+      "mae": 0.0923,
+      "coverage": 0.8141
     },
     {
       "forecast_model": "gbm",
       "horizon_h": 3,
-      "n": 3652,
-      "mae": 0.1661,
-      "coverage": 0.8165
+      "n": 3666,
+      "mae": 0.1657,
+      "coverage": 0.817
     },
     {
       "forecast_model": "gbm",
       "horizon_h": 6,
-      "n": 3652,
-      "mae": 0.2434,
-      "coverage": 0.8269
+      "n": 3666,
+      "mae": 0.2429,
+      "coverage": 0.8273
     },
     {
       "forecast_model": "gbm",
       "horizon_h": 12,
-      "n": 3632,
-      "mae": 0.3126,
-      "coverage": 0.8356
+      "n": 3657,
+      "mae": 0.3123,
+      "coverage": 0.8357
     },
     {
       "forecast_model": "gbm",
       "horizon_h": 24,
-      "n": 3621,
-      "mae": 0.3758,
-      "coverage": 0.8431
+      "n": 3628,
+      "mae": 0.3755,
+      "coverage": 0.8434
     },
     {
       "forecast_model": "gbm_weather",
@@ -79,7 +79,7 @@
       "coverage": 0.6964
     }
   ],
-  "forward_holdout_rows": 18766,
+  "forward_holdout_rows": 18840,
   "sites": {
     "USGS-03293500": {
       "site_id": "USGS-03293500",
@@ -87,15 +87,15 @@
       "forecast_model": "gbm",
       "weather_status": "disabled",
       "action": "none",
-      "as_of": "2027-01-02T06:15:00+00:00",
+      "as_of": "2027-01-02T17:15:00+00:00",
       "retrain": {
         "site_id": "USGS-03293500",
         "model_age_days": 82.0,
         "missing_do_7d": 0.0,
-        "logged_forecasts": 1370,
+        "logged_forecasts": 1375,
         "retrain": false,
         "reasons": [],
-        "scored_forecasts": 597
+        "scored_forecasts": 590
       },
       "input_drift": {
         "worst": "major",
@@ -112,7 +112,7 @@
       "output_drift": {
         "window_days": 14,
         "n_current": 170,
-        "n_reference": 185,
+        "n_reference": 180,
         "median_24h": {
           "psi": null,
           "status": "unknown"
@@ -140,15 +140,15 @@
       "forecast_model": "gbm",
       "weather_status": "disabled",
       "action": "none",
-      "as_of": "2027-01-02T06:00:00+00:00",
+      "as_of": "2027-01-02T18:00:00+00:00",
       "retrain": {
         "site_id": "USGS-02344630",
         "model_age_days": 82.0,
         "missing_do_7d": 0.0,
-        "logged_forecasts": 1370,
+        "logged_forecasts": 1375,
         "retrain": false,
         "reasons": [],
-        "scored_forecasts": 597
+        "scored_forecasts": 592
       },
       "input_drift": {
         "worst": "stable",
@@ -165,7 +165,7 @@
       "output_drift": {
         "window_days": 14,
         "n_current": 170,
-        "n_reference": 185,
+        "n_reference": 180,
         "median_24h": {
           "psi": null,
           "status": "unknown"
@@ -193,15 +193,15 @@
       "forecast_model": "gbm",
       "weather_status": "disabled",
       "action": "none",
-      "as_of": "2027-01-02T05:45:00+00:00",
+      "as_of": "2027-01-02T17:45:00+00:00",
       "retrain": {
         "site_id": "USGS-08065350",
         "model_age_days": 82.0,
         "missing_do_7d": 0.0,
-        "logged_forecasts": 1370,
+        "logged_forecasts": 1375,
         "retrain": false,
         "reasons": [],
-        "scored_forecasts": 593
+        "scored_forecasts": 589
       },
       "input_drift": {
         "worst": "elevated",
@@ -218,7 +218,7 @@
       "output_drift": {
         "window_days": 14,
         "n_current": 170,
-        "n_reference": 185,
+        "n_reference": 180,
         "median_24h": {
           "psi": null,
           "status": "unknown"
@@ -245,16 +245,16 @@
       "issued": 5,
       "forecast_model": "gbm",
       "weather_status": "disabled",
-      "action": "none",
-      "as_of": "2027-01-02T05:30:00+00:00",
+      "action": "maintenance",
+      "as_of": "2027-01-02T17:30:00+00:00",
       "retrain": {
         "site_id": "USGS-02336313",
         "model_age_days": 82.0,
         "missing_do_7d": 0.0,
-        "logged_forecasts": 1370,
+        "logged_forecasts": 1375,
         "retrain": false,
         "reasons": [],
-        "scored_forecasts": 596
+        "scored_forecasts": 592
       },
       "input_drift": {
         "worst": "stable",
@@ -271,7 +271,7 @@
       "output_drift": {
         "window_days": 14,
         "n_current": 170,
-        "n_reference": 185,
+        "n_reference": 180,
         "median_24h": {
           "psi": null,
           "status": "unknown"
@@ -299,15 +299,15 @@
       "forecast_model": "gbm",
       "weather_status": "disabled",
       "action": "none",
-      "as_of": "2027-01-02T06:15:00+00:00",
+      "as_of": "2027-01-02T18:15:00+00:00",
       "retrain": {
         "site_id": "USGS-02110400",
         "model_age_days": 82.0,
         "missing_do_7d": 0.0,
-        "logged_forecasts": 1370,
+        "logged_forecasts": 1375,
         "retrain": false,
         "reasons": [],
-        "scored_forecasts": 597
+        "scored_forecasts": 591
       },
       "input_drift": {
         "worst": "elevated",
@@ -324,7 +324,7 @@
       "output_drift": {
         "window_days": 14,
         "n_current": 170,
-        "n_reference": 185,
+        "n_reference": 180,
         "median_24h": {
           "psi": null,
           "status": "unknown"
@@ -352,15 +352,15 @@
       "forecast_model": "gbm",
       "weather_status": "disabled",
       "action": "none",
-      "as_of": "2027-01-02T05:30:00+00:00",
+      "as_of": "2027-01-02T17:30:00+00:00",
       "retrain": {
         "site_id": "USGS-10133650",
         "model_age_days": 82.0,
         "missing_do_7d": 0.0,
-        "logged_forecasts": 1370,
+        "logged_forecasts": 1375,
         "retrain": false,
         "reasons": [],
-        "scored_forecasts": 597
+        "scored_forecasts": 592
       },
       "input_drift": {
         "worst": "elevated",
@@ -377,7 +377,7 @@
       "output_drift": {
         "window_days": 14,
         "n_current": 170,
-        "n_reference": 185,
+        "n_reference": 180,
         "median_24h": {
           "psi": null,
           "status": "unknown"
@@ -405,15 +405,15 @@
       "forecast_model": "gbm",
       "weather_status": "disabled",
       "action": "none",
-      "as_of": "2027-01-02T05:45:00+00:00",
+      "as_of": "2027-01-02T17:45:00+00:00",
       "retrain": {
         "site_id": "USGS-01654500",
         "model_age_days": 82.0,
         "missing_do_7d": 0.0014880952380952328,
-        "logged_forecasts": 1370,
+        "logged_forecasts": 1375,
         "retrain": false,
         "reasons": [],
-        "scored_forecasts": 595
+        "scored_forecasts": 591
       },
       "input_drift": {
         "worst": "elevated",
@@ -430,7 +430,7 @@
       "output_drift": {
         "window_days": 14,
         "n_current": 170,
-        "n_reference": 185,
+        "n_reference": 180,
         "median_24h": {
           "psi": null,
           "status": "unknown"
@@ -458,15 +458,15 @@
       "forecast_model": "gbm",
       "weather_status": "disabled",
       "action": "warning",
-      "as_of": "2027-01-02T06:00:00+00:00",
+      "as_of": "2027-01-02T17:30:00+00:00",
       "retrain": {
         "site_id": "USGS-05576195",
         "model_age_days": 82.0,
         "missing_do_7d": 0.0,
-        "logged_forecasts": 1295,
+        "logged_forecasts": 1300,
         "retrain": false,
         "reasons": [],
-        "scored_forecasts": 453
+        "scored_forecasts": 448
       },
       "input_drift": {
         "worst": "major",
@@ -483,7 +483,7 @@
       "output_drift": {
         "window_days": 14,
         "n_current": 170,
-        "n_reference": 185,
+        "n_reference": 180,
         "median_24h": {
           "psi": null,
           "status": "unknown"
@@ -511,15 +511,15 @@
       "forecast_model": "gbm",
       "weather_status": "disabled",
       "action": "none",
-      "as_of": "2027-01-02T06:15:00+00:00",
+      "as_of": "2027-01-02T18:15:00+00:00",
       "retrain": {
         "site_id": "USGS-02110704",
         "model_age_days": 82.0,
         "missing_do_7d": 0.0,
-        "logged_forecasts": 1370,
+        "logged_forecasts": 1375,
         "retrain": false,
         "reasons": [],
-        "scored_forecasts": 597
+        "scored_forecasts": 592
       },
       "input_drift": {
         "worst": "stable",
@@ -536,7 +536,7 @@
       "output_drift": {
         "window_days": 14,
         "n_current": 170,
-        "n_reference": 185,
+        "n_reference": 180,
         "median_24h": {
           "psi": null,
           "status": "unknown"
@@ -564,15 +564,15 @@
       "forecast_model": "gbm",
       "weather_status": "disabled",
       "action": "none",
-      "as_of": "2027-01-02T06:15:00+00:00",
+      "as_of": "2027-01-02T17:15:00+00:00",
       "retrain": {
         "site_id": "USGS-08068000",
         "model_age_days": 82.0,
         "missing_do_7d": 0.0,
-        "logged_forecasts": 1370,
+        "logged_forecasts": 1375,
         "retrain": false,
         "reasons": [],
-        "scored_forecasts": 597
+        "scored_forecasts": 590
       },
       "input_drift": {
         "worst": "stable",
@@ -589,7 +589,7 @@
       "output_drift": {
         "window_days": 14,
         "n_current": 170,
-        "n_reference": 185,
+        "n_reference": 180,
         "median_24h": {
           "psi": null,
           "status": "unknown"
@@ -617,19 +617,19 @@
       "forecast_model": "gbm",
       "weather_status": "disabled",
       "action": "none",
-      "as_of": "2027-01-02T06:15:00+00:00",
+      "as_of": "2027-01-02T18:15:00+00:00",
       "retrain": {
         "site_id": "USGS-07143672",
         "model_age_days": 82.0,
-        "missing_do_7d": 0.5119047619047619,
-        "logged_forecasts": 1370,
+        "missing_do_7d": 0.44047619047619047,
+        "logged_forecasts": 1375,
         "retrain": true,
         "reasons": [
           "MAE at 1 h is 1.61x its evaluation level",
-          "interval coverage 0.57 below 0.65",
-          "51% of DO missing over the last 7 days"
+          "interval coverage 0.56 below 0.65",
+          "44% of DO missing over the last 7 days"
         ],
-        "scored_forecasts": 499
+        "scored_forecasts": 494
       },
       "input_drift": {
         "worst": "moderate",
@@ -646,7 +646,7 @@
       "output_drift": {
         "window_days": 14,
         "n_current": 170,
-        "n_reference": 185,
+        "n_reference": 180,
         "median_24h": {
           "psi": null,
           "status": "unknown"
@@ -658,7 +658,7 @@
         "status": "unknown"
       },
       "input_health": {
-        "do_observed_7d": 0.4880952380952381
+        "do_observed_7d": 0.5595238095238095
       },
       "reference_mae": {
         "1": 0.08258792637614179,
@@ -674,15 +674,15 @@
       "forecast_model": "gbm",
       "weather_status": "disabled",
       "action": "none",
-      "as_of": "2027-01-02T05:45:00+00:00",
+      "as_of": "2027-01-02T17:45:00+00:00",
       "retrain": {
         "site_id": "USGS-03290500",
         "model_age_days": 82.0,
         "missing_do_7d": 0.0,
-        "logged_forecasts": 1370,
+        "logged_forecasts": 1375,
         "retrain": false,
         "reasons": [],
-        "scored_forecasts": 565
+        "scored_forecasts": 561
       },
       "input_drift": {
         "worst": "stable",
@@ -699,7 +699,7 @@
       "output_drift": {
         "window_days": 14,
         "n_current": 170,
-        "n_reference": 185,
+        "n_reference": 180,
         "median_24h": {
           "psi": null,
           "status": "unknown"
@@ -726,16 +726,16 @@
       "issued": 5,
       "forecast_model": "gbm",
       "weather_status": "disabled",
-      "action": "maintenance",
-      "as_of": "2027-01-02T06:00:00+00:00",
+      "action": "none",
+      "as_of": "2027-01-02T18:00:00+00:00",
       "retrain": {
         "site_id": "USGS-01184000",
         "model_age_days": 82.0,
         "missing_do_7d": 0.005952380952380931,
-        "logged_forecasts": 1370,
+        "logged_forecasts": 1375,
         "retrain": false,
         "reasons": [],
-        "scored_forecasts": 596
+        "scored_forecasts": 592
       },
       "input_drift": {
         "worst": "elevated",
@@ -752,7 +752,7 @@
       "output_drift": {
         "window_days": 14,
         "n_current": 170,
-        "n_reference": 185,
+        "n_reference": 180,
         "median_24h": {
           "psi": null,
           "status": "unknown"
@@ -780,18 +780,18 @@
       "forecast_model": "gbm",
       "weather_status": "disabled",
       "action": "none",
-      "as_of": "2027-01-02T06:00:00+00:00",
+      "as_of": "2027-01-02T18:00:00+00:00",
       "retrain": {
         "site_id": "USGS-08211200",
         "model_age_days": 82.0,
         "missing_do_7d": 0.0,
-        "logged_forecasts": 1370,
+        "logged_forecasts": 1375,
         "retrain": true,
         "reasons": [
-          "MAE at 1 h is 1.25x its evaluation level",
-          "MAE at 3 h is 1.32x its evaluation level"
+          "MAE at 1 h is 1.26x its evaluation level",
+          "MAE at 3 h is 1.33x its evaluation level"
         ],
-        "scored_forecasts": 597
+        "scored_forecasts": 592
       },
       "input_drift": {
         "worst": "major",
@@ -808,7 +808,7 @@
       "output_drift": {
         "window_days": 14,
         "n_current": 170,
-        "n_reference": 185,
+        "n_reference": 180,
         "median_24h": {
           "psi": null,
           "status": "unknown"
